@@ -276,11 +276,10 @@ so nothing in them touches a real account.
 
 <table>
 <tr>
-<td width="62%" valign="top"><img src="docs/assets/readme/genisys/setup.gif" alt="Walking through the three setup steps: your way, your apps and connections" width="100%" /></td>
+<td width="62%" valign="top"><img src="docs/assets/readme/genisys/setup.gif" alt="Walking through the two setup steps: your way and connections" width="100%" /></td>
 <td width="38%" valign="top">
   <ol>
     <li>Open Genisys. Setup asks what you would like to do first; pick one and press <b>Continue</b>.</li>
-    <li><b>Your apps</b> lists the supported creative, media and Office apps already on this PC.</li>
     <li><b>Connections</b> suggests services and asks how agents get AI: free models, your own keys or a Genisys account.</li>
     <li>Choose <b>Set up AI</b>, or <b>Do this later</b>. Nothing connects until you choose it.</li>
   </ol>
